@@ -4,6 +4,7 @@ description: "Survey results, volumes and financials, the defense-spend opportun
 date: 2026-09-30
 dateString: September 2026
 draft: false
+showToc: false
 
 weight: 101
 cover:

@@ -4,6 +4,7 @@ description: "Survey results and analysis on volumes and financials, tariffs and
 date: 2026-05-29
 dateString: May 2026
 draft: false
+showToc: false
 
 weight: 104
 cover:
