@@ -8,6 +8,13 @@
     <language>en-us</language>
     <atom:link href="https://benh7702.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Lead-Lag Relations in Commodity Spreads: An Extended Model</title>
+      <link>https://benh7702.github.io/projects/commodity_spreads/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://benh7702.github.io/projects/commodity_spreads/</guid>
+      <description>Co-authored with Oscar Brooks and Mattia Imeri</description>
+    </item>
+    <item>
       <title>Estimation Error in Portfolio Optimisation</title>
       <link>https://benh7702.github.io/projects/p1/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
